@@ -1,30 +1,18 @@
 <template>
-  <nav>
-    <router-link to="/">Home</router-link> |
-    <router-link to="/about">About</router-link>
-  </nav>
-  <router-view/>
+  <div id="app" class="font-sans">
+    <!-- Navbar ama link-yada kale -->
+    <nav class="bg-gray-800 p-4 text-white flex space-x-4">
+      <router-link to="/" class="hover:underline">Home</router-link>
+      <router-link to="/about" class="hover:underline">About</router-link>
+    </nav>
+
+    <!-- Halkaan ayaa lagu muujinayaa View-ga -->
+    <router-view />
+  </div>
 </template>
 
-<style>
-#app {
-  font-family: Avenir, Helvetica, Arial, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  text-align: center;
-  color: #2c3e50;
+<script>
+export default {
+  name: 'App'
 }
-
-nav {
-  padding: 30px;
-}
-
-nav a {
-  font-weight: bold;
-  color: #2c3e50;
-}
-
-nav a.router-link-exact-active {
-  color: #42b983;
-}
-</style>
+</script>
